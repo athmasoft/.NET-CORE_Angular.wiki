@@ -22,4 +22,9 @@ Want to fix it
 We have to directly run from the src/app/.html files and it will hopefully run fine as it ran for me successfully.
 For running it through localhost follow the below steps,
 
+Trying out from the below link,
+https://docs.microsoft.com/en-us/aspnet/core/client-side/spa/angular?view=aspnetcore-2.2&tabs=netcore-cli
+
+>>
+
 
