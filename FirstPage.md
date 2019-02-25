@@ -19,4 +19,7 @@ Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware.Invoke(HttpContext context
 Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddleware.Invoke(HttpContext context)
 
 Want to fix it 
+We have to directly run from the src/app/.html files and it will hopefully run fine as it ran for me successfully.
+For running it through localhost follow the below steps,
+
 
